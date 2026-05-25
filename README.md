@@ -5,7 +5,7 @@ I’m a Junior Computer Science Student at Yeshiva University, with a concentrat
 Check out my [portfolio](https://iddobarnoon.github.io/i-portfolio)
 
 ### Experience  
--  **Software Engineer Intern @ Axonius**
+-  **Software Engineer Intern @ Axonius**   
    *Incoming Summer 2026*
 -  **Machine Learning Engineering Intern @ Lendbuzz**  
    *Machine learning, ML Infra, and Dev Tools*  
