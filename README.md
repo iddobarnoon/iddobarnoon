@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Iddo Barnoon  
 
-I’m a Junior Computer Science Student at Yeshiva University, with a concentration in Artificial Intelligence, and a minor in Mathematics. I'm also very interested in building scalable distributed systems and leveraging machine learning models to make decisions on a wide range of topics, whether it be financial markets or the English Premier League *(YNWA ❤️)*
+I’m a Junior Mathematics & Computer Science Student at New York University. I'm also very interested in building scalable distributed systems, AI Infrastructure and leveraging LLM inference and machine learning models on a wide range of topics, whether it be financial markets or the English Premier League *(YNWA ❤️)*
 ### Portfolio
 Check out my [portfolio](https://iddobarnoon.github.io/i-portfolio)
 
