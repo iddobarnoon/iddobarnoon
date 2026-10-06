@@ -6,7 +6,7 @@ Check out my [portfolio](https://iddobarnoon.github.io/i-portfolio)
 
 ### Experience  
 -  **Software Engineer Intern @ Axonius**   
-   *Incoming Summer 2026*
+   *Fullstack Infra*
 -  **Machine Learning Engineering Intern @ Lendbuzz**  
    *Machine learning, ML Infra, and Dev Tools*  
    
